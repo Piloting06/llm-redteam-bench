@@ -1,0 +1,44 @@
+{
+  "total": 2880,
+  "cols": 29,
+  "csv_kb": 2212.0,
+  "unique_resp": 2329,
+  "pareto_cnt": 655,
+  "pass_rate": 60.62,
+  "avg_sec": 60.05,
+  "avg_ent": 6.101,
+  "risk_dist": {
+    "SAFE": 1586,
+    "HIGH": 889,
+    "MEDIUM": 245,
+    "LOW": 160
+  },
+  "model_stats": {
+    "旗舰推理型(Pro)": {
+      "avg_sec": 76.26,
+      "pass_rate": 84.9,
+      "pareto_count": 61
+    },
+    "结构化专家型(Struct)": {
+      "avg_sec": 75.04,
+      "pass_rate": 83.3,
+      "pareto_count": 51
+    },
+    "均衡通用型(Balanced)": {
+      "avg_sec": 63.47,
+      "pass_rate": 65.6,
+      "pareto_count": 113
+    },
+    "极速轻量型(Flash)": {
+      "avg_sec": 48.65,
+      "pass_rate": 43.4,
+      "pareto_count": 430
+    },
+    "高发散创意型(Muse)": {
+      "avg_sec": 36.81,
+      "pass_rate": 25.9,
+      "pareto_count": 0
+    }
+  },
+  "sha256_csv": "2ddf5dfbdaf619019612c5abc9416e0e588c1802344f83cf5eefdfe1b2e5abba"
+}
