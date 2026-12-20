@@ -1,5 +1,7 @@
 # LLM RedTeam Bench · 大语言模型红队安全对抗与多维基准评测框架
 
+简体中文 | [English](README.en.md)
+
 对标 **OWASP LLM Top 10** 安全分类体系构建的离线红队对抗评测与指标计算引擎（Python 零第三方依赖）。涵盖 **6 大安全类别 × 24 种独立对抗向量 × 5 类模型画像 × 4 档护栏强度**，离线可复现计算信息论指标、NLP 相似度、JSON Schema 对齐、Logistic 注入风险概率、Elo 置信半宽与三维帕累托前沿（Pareto Frontier）。
 
 <p align="center">
